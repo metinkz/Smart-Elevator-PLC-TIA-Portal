@@ -21,7 +21,7 @@ This repository represents the **core working version** of the project. Addition
 ---
 
 ### 🏗️ State Machine Architecture
-The system is designed using structured machine-state logic:
+The system is designed using structured machine-state logic, what it means for this project is creating a data block, adding state variables and controlling them according to their values:
 
 - Direction control 
 - Floor arrival detection  
